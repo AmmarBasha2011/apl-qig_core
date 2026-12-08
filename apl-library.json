@@ -1,0 +1,20 @@
+{
+  "name": "qig_core",
+  "package": "qig-core",
+  "version": "1.0.0",
+  "title": "مكتبة qig_core — مكتبة qig_core للغة APL للغة APL",
+  "description": "مكتبة qig_core للغة APL. كلمات عربية للغة APL تلف حزمة qig_core.",
+  "entry": "qig_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qig-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qig_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qig_core"
+}
